@@ -122,3 +122,7 @@ This project demonstrates how to handle API requests efficiently in a React appl
 Saiyam Doshi
 
 ---
+
+## Screenshot
+
+![screenshot project]()
